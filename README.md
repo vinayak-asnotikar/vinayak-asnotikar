@@ -34,7 +34,7 @@ I work from business requirements first—translating operational bottlenecks in
 ---
 
 ### Live Web Prototypes & Active Client Work
-- **Crissón Pâtisserie** *(Active Client Build · Colombia)* — Transitioning DM/WhatsApp manual pastry operations into a structured Next.js, TypeScript, Drizzle ORM, Cloudflare D1/R2 platform with role-based admin workflows.
+- **Crissón Pâtisserie** *(Active Client Build)* — Transitioning DM/WhatsApp manual pastry operations into a structured Next.js, TypeScript, Drizzle ORM, Cloudflare D1/R2 platform with role-based admin workflows.
 - **6 Independent Regional Prototypes (Cloudflare Pages):**
   - [**Manara Tower**](https://manaratower.pages.dev) — Bilingual EN/AR commercial real estate twin (Three.js + MapLibre GL)
   - [**Tawreed**](https://tawreedprocurement.pages.dev) — Bilingual EN/AR GCC supplier onboarding & e-tendering desk
