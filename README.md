@@ -4,7 +4,7 @@
 
 ### Technology & Digital Solutions · Business Applications · Product Development
 
-<a href="https://vinayak-asnotikar.pages.dev/>Portfolio</a>
+<a href="https://vinayak-asnotikar.pages.dev/">Portfolio</a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/vinayak-asnotikar/">LinkedIn</a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
