@@ -37,8 +37,8 @@ Based in **Kuwait**, I build commercial digital platforms for clients, ship inde
 | Role | Organisation | When |
 |---|---|---|
 | Independent Projects & Product Development | Independent · Kuwait | Feb 2026 — Present |
-| IT Coordinator | Financial Services (NBFC) · Karnataka, India | Apr 2022 — Jul 2025 |
-| IT & Administrative Assistant | Financial Services (NBFC) · Karnataka, India | Sep 2020 — Mar 2022 |
+| IT Coordinator | Tervane Finance PVT. LTD. · Karnataka, India | Apr 2022 — Jul 2025 |
+| IT & Administrative Assistant | Tervane Finance PVT. LTD. · Karnataka, India | Sep 2020 — Mar 2022 |
 | Customer Support Executive | Intelenet Global Services · Karnataka, India | May 2018 — Oct 2018 |
 
 ## Live platforms & builds *(private source)*
