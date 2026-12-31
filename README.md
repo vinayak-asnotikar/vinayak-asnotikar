@@ -7,7 +7,7 @@ I work from business requirements first—translating operational bottlenecks in
 
 ---
 
-### Open-Source Utilities (6 Public Repos · MIT · CI Verified)
+### CLI & Developer Tools
 
 | Repository | Stack | Purpose |
 | :--- | :--- | :--- |
@@ -20,7 +20,7 @@ I work from business requirements first—translating operational bottlenecks in
 
 ---
 
-### Engineering, AI SDLC & Business Playbooks (6 Public Repos)
+### Engineering & AI Playbooks
 
 | Playbook | Focus |
 | :--- | :--- |
